@@ -1,17 +1,18 @@
 # Situação dos sistemas DF
 
-Atualizado em 19/12/2026 05:10 (Brasília). Conferência a cada 5 minutos pelo workflow "Monitor".
+Atualizado em 20/12/2026 22:41 (Brasília). Conferência a cada 5 minutos pelo workflow "Monitor".
 
 | Sistema | Agora |
 |---|---|
-| Página inicial | no ar |
-| Action Log | no ar |
-| Vistorias | no ar |
-| Aprovações | no ar |
-| Boletim | no ar |
+| Página inicial | fora do ar (resposta 000) |
+| Action Log | fora do ar (resposta 000) |
+| Vistorias | fora do ar (resposta 000) |
+| Aprovações | fora do ar (resposta 000) |
+| Boletim | fora do ar (resposta 000) |
 
 ## Últimas quedas
 
+- Página inicial: 20/12/2026 22:41 até agora · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/17
 - Boletim: 18/12/2026 23:24 até 19/12 05:10 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/16
 - Aprovações: 18/12/2026 23:24 até 19/12 05:10 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/15
 - Vistorias: 18/12/2026 23:24 até 19/12 05:10 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/14
