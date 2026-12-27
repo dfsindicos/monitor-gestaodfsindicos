@@ -1,17 +1,22 @@
 # Situação dos sistemas DF
 
-Atualizado em 27/12/2026 11:56 (Brasília). Conferência a cada 5 minutos pelo workflow "Monitor".
+Atualizado em 27/12/2026 16:17 (Brasília). Conferência a cada 5 minutos pelo workflow "Monitor".
 
 | Sistema | Agora |
 |---|---|
-| Página inicial | fora do ar (resposta 000) |
-| Action Log | fora do ar (resposta 000) |
-| Vistorias | fora do ar (resposta 000) |
-| Aprovações | fora do ar (resposta 000) |
-| Boletim | fora do ar (resposta 000) |
+| Página inicial | no ar |
+| Action Log | no ar |
+| Vistorias | no ar |
+| Aprovações | no ar |
+| Boletim | no ar |
 
 ## Últimas quedas
 
+- Boletim: 27/12/2026 11:56 até 27/12 16:17 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/36
+- Aprovações: 27/12/2026 11:56 até 27/12 16:17 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/35
+- Vistorias: 27/12/2026 11:56 até 27/12 16:17 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/34
+- Action Log: 27/12/2026 11:56 até 27/12 16:17 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/33
+- Página inicial: 27/12/2026 11:56 até 27/12 16:17 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/32
 - Boletim: 24/12/2026 22:47 até 25/12 05:08 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/31
 - Aprovações: 24/12/2026 22:46 até 25/12 05:08 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/30
 - Vistorias: 24/12/2026 22:46 até 25/12 05:08 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/29
@@ -27,8 +32,3 @@ Atualizado em 27/12/2026 11:56 (Brasília). Conferência a cada 5 minutos pelo w
 - Vistorias: 20/12/2026 22:41 até 21/12 04:52 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/19
 - Action Log: 20/12/2026 22:41 até 21/12 04:52 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/18
 - Página inicial: 20/12/2026 22:41 até 21/12 04:52 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/17
-- Boletim: 18/12/2026 23:24 até 19/12 05:10 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/16
-- Aprovações: 18/12/2026 23:24 até 19/12 05:10 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/15
-- Vistorias: 18/12/2026 23:24 até 19/12 05:10 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/14
-- Action Log: 18/12/2026 23:24 até 19/12 05:10 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/13
-- Página inicial: 18/12/2026 23:24 até 19/12 05:10 · https://github.com/dfsindicos/monitor-gestaodfsindicos/issues/12
